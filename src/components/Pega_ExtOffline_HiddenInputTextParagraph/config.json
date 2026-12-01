@@ -1,0 +1,48 @@
+{
+    "name": "Pega_ExtOffline_HiddenInputTextParagraph",
+    "label": "Hidden Input",
+    "description": "Hidden Input",
+    "organization": "Pega",
+    "version": "0.0.1",
+    "library": "ExtOffline",
+    "allowedApplications": [],
+    "componentKey": "Pega_ExtOffline_HiddenInputTextParagraph",
+    "type": "Field",
+    "subtype": "Text-Paragraph",
+    "properties": [
+        {
+            "label": "Advanced",
+            "format": "GROUP",
+            "collapsible": true,
+            "properties": [
+                {
+                    "name": "testId",
+                    "label": "Test ID",
+                    "format": "TEXT",
+                    "ignorePattern": "[^-_\\p{N}\\p{L}]",
+                    "includeAnnotations": false
+                }
+            ]
+        },
+        {
+            "format": "LABEL",
+            "label": "About",
+            "name": "PegaAboutLabel",
+            "variant": "h3"
+        },
+        {
+            "format": "LABEL",
+            "label": "Pega_ExtOffline 0.0.1, Fri Nov 27 2026, 25.1.4-107085",
+            "name": "PegaAboutData",
+            "variant": "primary"
+        }
+    ],
+    "defaultConfig": {
+        "detailFVLItem": true,
+        "isFormWidth": false,
+        "isContainerWidth": false
+    },
+    "buildDate": "2026-11-27T14:43:56.473Z",
+    "infinityVersion": "25.1.4-107085",
+    "packageCosmosVersion": "8.27.2"
+}
