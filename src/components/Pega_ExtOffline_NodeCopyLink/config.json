@@ -1,0 +1,83 @@
+{
+    "name": "Pega_ExtOffline_NodeCopyLink",
+    "label": "Node Copy Link",
+    "description": "Renders link which - upon cliked - creates copy of current item and insert it within list next to it.",
+    "organization": "Pega",
+    "version": "0.0.1",
+    "library": "ExtOffline",
+    "allowedApplications": [],
+    "componentKey": "Pega_ExtOffline_NodeCopyLink",
+    "type": "Field",
+    "subtype": "Text",
+    "properties": [
+        {
+            "key": "displayLabel",
+            "name": "displayLabel",
+            "label": "Display Label",
+            "format": "TEXT"
+        },
+        {
+            "name": "tooltip",
+            "label": "Tooltip",
+            "format": "TEXT"
+        },
+        {
+            "name": "debug",
+            "label": "Debug",
+            "format": "SELECT",
+            "defaultValue": "off",
+            "source": [
+                {
+                    "key": "off",
+                    "value": "off"
+                },
+                {
+                    "key": "on",
+                    "value": "on"
+                }
+            ]
+        },
+        {
+            "name": "visibility",
+            "label": "Visible",
+            "format": "VISIBILITY"
+        },
+        {
+            "name": "disabled",
+            "label": "Disabled",
+            "format": "DISABLED"
+        },
+        {
+            "label": "Advanced",
+            "format": "GROUP",
+            "collapsible": true,
+            "properties": [
+                {
+                    "name": "testId",
+                    "label": "Test ID",
+                    "format": "TEXT",
+                    "ignorePattern": "[^-_\\p{N}\\p{L}]",
+                    "includeAnnotations": false
+                }
+            ]
+        },
+        {
+            "format": "LABEL",
+            "label": "About",
+            "name": "PegaAboutLabel",
+            "variant": "h3"
+        },
+        {
+            "format": "LABEL",
+            "label": "Pega_ExtOffline 0.0.1, Fri Nov 27 2026, 25.1.4-107085",
+            "name": "PegaAboutData",
+            "variant": "primary"
+        }
+    ],
+    "defaultConfig": {
+        "label": "@L $this.label"
+    },
+    "buildDate": "2026-11-27T14:43:56.534Z",
+    "infinityVersion": "25.1.4-107085",
+    "packageCosmosVersion": "8.27.2"
+}
