@@ -1,3 +1,11 @@
+<<<<<<< HEAD
+=======
+lib
+keys
+storybook-static
+tasks.config.json
+
+>>>>>>> origin/main
 # Logs
 logs
 *.log
@@ -5,6 +13,10 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
+<<<<<<< HEAD
+=======
+.pnpm-debug.log*
+>>>>>>> origin/main
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
@@ -56,6 +68,15 @@ web_modules/
 # Optional stylelint cache
 .stylelintcache
 
+<<<<<<< HEAD
+=======
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+>>>>>>> origin/main
 # Optional REPL history
 .node_repl_history
 
@@ -67,8 +88,15 @@ web_modules/
 
 # dotenv environment variable files
 .env
+<<<<<<< HEAD
 .env.*
 !.env.example
+=======
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+>>>>>>> origin/main
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -81,10 +109,13 @@ out
 # Nuxt.js build / generate output
 .nuxt
 dist
+<<<<<<< HEAD
 .output
 
 # NitroJS
 .nitro/
+=======
+>>>>>>> origin/main
 
 # Gatsby files
 .cache/
@@ -95,6 +126,7 @@ dist
 # vuepress build output
 .vuepress/dist
 
+<<<<<<< HEAD
 # vuepress v2.x temp directory
 .temp
 
@@ -106,6 +138,11 @@ dist
 
 # vitepress cache directory
 **/.vitepress/cache
+=======
+# vuepress v2.x temp and cache directory
+.temp
+.cache
+>>>>>>> origin/main
 
 # Docusaurus cache and generated files
 .docusaurus
@@ -119,6 +156,7 @@ dist
 # DynamoDB Local files
 .dynamodb/
 
+<<<<<<< HEAD
 # Firebase cache directory
 .firebase/
 
@@ -172,3 +210,21 @@ coverage/
 .cache/
 .tmp/
 temp/
+=======
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+.DS_Store
+
+# Devcontainer certs
+.devcontainer/root_ca.crt
+>>>>>>> origin/main

@@ -1,0 +1,90 @@
+{
+  "name": "Pega_Extensions_DataSemanticLink",
+  "label": "Data Semantic Link",
+  "description": "Data Semantic Link",
+  "organization": "Pega",
+  "version": "1.0.0",
+  "library": "Extensions",
+  "allowedApplications": [],
+  "componentKey": "Pega_Extensions_DataSemanticLink",
+  "type": "Field",
+  "subtype": "Text",
+  "properties": [
+    {
+      "key": "displayLabel",
+	  "name": "displayLabel",
+      "label": "Display Label",
+      "format": "TEXT"
+    },
+	{
+      "key": "displayValue",
+	  "name": "displayValue",
+      "label": "Display Value",
+      "format": "PROPERTY"
+    },
+	{
+      "name": "dataViewName",
+      "label": "Data View Name",
+      "format": "TEXT",
+      "required": true
+    },
+	{
+      "name": "dataKeyProperty",
+      "label": "Data Key Property",
+      "format": "TEXT",
+      "defaultValue": "pyGUID"
+    },	
+	{
+      "name": "displayVariant",
+      "label": "Variant",
+      "format": "SELECT",
+      "defaultValue": "sameWindow",
+      "source": [
+        {
+          "key": "sameWindow",
+          "value": "The same window"
+        },
+		{
+          "key": "newTab",
+          "value": "New tab"
+        },
+        {
+          "key": "preview",
+          "value": "Preview"
+        }
+      ]
+    },
+	{
+      "name": "tooltip",
+      "label": "Tooltip",
+      "format": "TEXT"
+    },
+    {
+      "name": "visibility",
+      "label": "Visible",
+      "format": "VISIBILITY"
+    },
+    {
+      "name": "disabled",
+      "label": "Disabled",
+      "format": "DISABLED"
+    },
+    {
+      "label": "Advanced",
+      "format": "GROUP",
+      "collapsible": true,
+      "properties": [
+        {
+          "name": "testId",
+          "label": "Test ID",
+          "format": "TEXT",
+          "ignorePattern": "[^-_\\p{N}\\p{L}]",
+          "includeAnnotations": false
+        }
+      ]
+    }
+  ],
+  "defaultConfig": {
+    "label": "@L $this.label"
+  }
+}
